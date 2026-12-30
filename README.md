@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/d6c9af2c-d9f2-4f18-b655-6af7f2ee1386)
+<img width="2172" height="724" alt="Banner tecnológico de Edgar Gómez" src="https://github.com/user-attachments/assets/8a803e41-d371-432f-9e16-d5c410948601" />
 
 # Hey, I'm Edgar!
 
